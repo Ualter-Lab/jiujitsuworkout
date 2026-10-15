@@ -6,16 +6,13 @@ const WORKOUT_DAYS = [
     weekday: 1,
     short: "Seg",
     name: "Segunda",
-    focus: "Upper — Força + Jiu-jítsu",
+    focus: "Peito + Tríceps",
     exercises: [
-      { id: "mon-bench", videoKey: "bench-press", name: "Supino reto", scheme: "5×5" },
-      { id: "mon-weighted-pullup", videoKey: "pullup", name: "Barra fixa com peso (ou puxada pesada)", scheme: "5×5" },
-      { id: "mon-barbell-row", videoKey: "barbell-row", name: "Remada curvada", scheme: "4×6" },
-      { id: "mon-ohp", videoKey: "overhead-press", name: "Desenvolvimento militar", scheme: "4×5" },
-      { id: "mon-curl", videoKey: "barbell-curl", name: "Rosca direta", scheme: "3×6–8" },
-      { id: "mon-lateral-raise", videoKey: "lateral-raise", name: "Elevação lateral", scheme: "3×12" },
-      { id: "mon-farmers-walk", videoKey: "farmers-walk", name: "Farmer's Walk", scheme: "4×40–60s", grip: true },
-      { id: "mon-dead-hang", videoKey: "dead-hang", name: "Dead Hang", scheme: "3× até quase falhar", grip: true },
+      { id: "seg-supino-reto", videoKey: "bench-press", name: "Supino reto", scheme: "4×8–10" },
+      { id: "seg-supino-inclinado-halteres", videoKey: "db-incline-press", name: "Supino inclinado com halteres", scheme: "3×10" },
+      { id: "seg-crucifixo", videoKey: "chest-fly", name: "Crucifixo", scheme: "3×12" },
+      { id: "seg-triceps-corda", videoKey: "triceps-rope", name: "Tríceps corda", scheme: "3×12" },
+      { id: "seg-triceps-testa", videoKey: "skull-crusher", name: "Tríceps testa", scheme: "3×10" },
     ],
   },
   {
@@ -23,31 +20,13 @@ const WORKOUT_DAYS = [
     weekday: 2,
     short: "Ter",
     name: "Terça",
-    focus: "Lower — Força",
+    focus: "Costas + Bíceps",
     exercises: [
-      { id: "tue-squat", videoKey: "squat", name: "Agachamento livre", scheme: "5×5" },
-      { id: "tue-rdl", videoKey: "rdl", name: "Levantamento terra romeno", scheme: "4×6" },
-      { id: "tue-lunge", videoKey: "db-lunge", name: "Afundo com halteres", scheme: "3×8 cada perna" },
-      { id: "tue-calf-raise", videoKey: "standing-calf-raise", name: "Panturrilha em pé", scheme: "4×15" },
-      { id: "tue-weighted-plank", videoKey: "weighted-plank", name: "Prancha com peso", scheme: "3×1min", core: true },
-      { id: "tue-leg-raise", videoKey: "leg-raise", name: "Elevação de pernas", scheme: "3×15", core: true },
-    ],
-  },
-  {
-    id: "wednesday",
-    weekday: 3,
-    short: "Qua",
-    name: "Quarta",
-    focus: "Upper — Potência + Jiu-jítsu",
-    exercises: [
-      { id: "wed-speed-bench", videoKey: "speed-bench", name: "Supino explosivo", scheme: "6×3", note: "60–70% da carga máxima" },
-      { id: "wed-pullup", videoKey: "pullup", name: "Barra fixa", scheme: "4× máximo" },
-      { id: "wed-seated-row", videoKey: "seated-row", name: "Remada baixa", scheme: "4×8" },
-      { id: "wed-db-press", videoKey: "db-shoulder-press", name: "Desenvolvimento com halteres", scheme: "3×8" },
-      { id: "wed-face-pull", videoKey: "face-pull", name: "Face Pull", scheme: "3×15" },
-      { id: "wed-hammer-curl", videoKey: "hammer-curl", name: "Rosca martelo", scheme: "3×8–10" },
-      { id: "wed-triceps-rope", videoKey: "triceps-rope", name: "Tríceps corda", scheme: "3×10" },
-      { id: "wed-towel-hang", videoKey: "towel-hang", name: "Hangs na toalha", scheme: "3×30–45s", grip: true },
+      { id: "ter-puxada-frontal", videoKey: "lat-pulldown", name: "Puxada frontal", scheme: "4×8–10" },
+      { id: "ter-remada-curvada", videoKey: "barbell-row", name: "Remada curvada", scheme: "3×10" },
+      { id: "ter-remada-baixa", videoKey: "seated-row", name: "Remada baixa", scheme: "3×10" },
+      { id: "ter-rosca-direta", videoKey: "barbell-curl", name: "Rosca direta", scheme: "3×10" },
+      { id: "ter-rosca-martelo", videoKey: "hammer-curl", name: "Rosca martelo", scheme: "3×12" },
     ],
   },
   {
@@ -55,15 +34,13 @@ const WORKOUT_DAYS = [
     weekday: 4,
     short: "Qui",
     name: "Quinta",
-    focus: "Full Body — Pesado",
+    focus: "Perna completa",
     exercises: [
-      { id: "thu-deadlift", videoKey: "deadlift", name: "Levantamento terra", scheme: "5×3" },
-      { id: "thu-incline-bench", videoKey: "incline-bench", name: "Supino inclinado", scheme: "4×6" },
-      { id: "thu-pullup", videoKey: "pullup", name: "Barra fixa", scheme: "4×6" },
-      { id: "thu-ohp", videoKey: "overhead-press", name: "Desenvolvimento militar", scheme: "3×8" },
-      { id: "thu-one-arm-row", videoKey: "one-arm-row", name: "Remada unilateral", scheme: "3×10" },
-      { id: "thu-heavy-farmers", videoKey: "farmers-walk", name: "Farmer's Walk pesado", scheme: "5×30s", grip: true },
-      { id: "thu-cable-crunch", videoKey: "cable-crunch", name: "Abdominal na polia ou máquina", scheme: "3×15", core: true },
+      { id: "qui-agachamento", videoKey: "squat", name: "Agachamento", scheme: "4×8–10" },
+      { id: "qui-leg-press", videoKey: "leg-press", name: "Leg press", scheme: "3×12" },
+      { id: "qui-extensora", videoKey: "leg-extension", name: "Cadeira extensora", scheme: "3×12" },
+      { id: "qui-flexora", videoKey: "leg-curl", name: "Mesa flexora", scheme: "3×12" },
+      { id: "qui-panturrilha-em-pe", videoKey: "standing-calf-raise", name: "Panturrilha em pé", scheme: "4×15" },
     ],
   },
   {
@@ -71,51 +48,56 @@ const WORKOUT_DAYS = [
     weekday: 5,
     short: "Sex",
     name: "Sexta",
-    focus: "Upper — Resistência + Jiu-jítsu",
+    focus: "Peito + Costas",
     exercises: [
-      { id: "fri-bench", videoKey: "bench-press", name: "Supino reto", scheme: "3×10" },
-      { id: "fri-one-arm-row", videoKey: "one-arm-row", name: "Remada unilateral", scheme: "3×10" },
-      { id: "fri-pullup", videoKey: "pullup", name: "Barra fixa", scheme: "3× máximo" },
-      { id: "fri-preacher-curl", videoKey: "preacher-curl", name: "Rosca Scott", scheme: "3×10–12" },
-      { id: "fri-reverse-curl", videoKey: "reverse-curl", name: "Rosca inversa", scheme: "3×12" },
-      { id: "fri-french-press", videoKey: "french-press", name: "Tríceps francês", scheme: "3×12" },
-      { id: "fri-lateral-raise", videoKey: "lateral-raise", name: "Elevação lateral", scheme: "3×15" },
-      { id: "fri-reverse-fly", videoKey: "reverse-fly", name: "Crucifixo inverso (ou Face Pull)", scheme: "3×15" },
-      { id: "fri-dead-hang", videoKey: "dead-hang", name: "Dead Hang", scheme: "3× até quase falhar", grip: true },
-      { id: "fri-wrist-roller", videoKey: "wrist-roller", name: "Wrist Roller", scheme: "3 voltas", grip: true },
+      { id: "sex-supino-inclinado", videoKey: "incline-bench", name: "Supino inclinado", scheme: "3×10" },
+      { id: "sex-crossover", videoKey: "cable-crossover", name: "Crossover", scheme: "3×12" },
+      { id: "sex-barra-fixa", videoKey: "pullup", name: "Barra fixa ou puxada", scheme: "3×8–10" },
+      { id: "sex-remada-unilateral", videoKey: "one-arm-row", name: "Remada unilateral", scheme: "3×10" },
+      { id: "sex-pullover", videoKey: "pullover", name: "Pullover", scheme: "3×12" },
+    ],
+  },
+  {
+    id: "saturday",
+    weekday: 6,
+    short: "Sáb",
+    name: "Sábado",
+    focus: "Braços + Pernas leve",
+    exercises: [
+      { id: "sab-rosca-alternada", videoKey: "alternating-curl", name: "Rosca alternada", scheme: "3×12" },
+      { id: "sab-triceps-frances", videoKey: "french-press", name: "Tríceps francês", scheme: "3×12" },
+      { id: "sab-rosca-concentrada", videoKey: "concentration-curl", name: "Rosca concentrada", scheme: "2×12" },
+      { id: "sab-afundo", videoKey: "db-lunge", name: "Afundo", scheme: "3×12" },
+      { id: "sab-stiff", videoKey: "stiff", name: "Stiff", scheme: "3×10" },
+      { id: "sab-panturrilha-sentado", videoKey: "seated-calf-raise", name: "Panturrilha sentado", scheme: "3×15" },
     ],
   },
 ];
 
 const RULES = [
   {
-    title: "Exercícios principais",
+    title: "Séries e descanso",
     items: [
-      "<strong>Supino, Barra fixa, Agachamento e Terra</strong>",
-      "Trabalhe sempre entre <strong>3 e 6 repetições</strong>",
-      "Foque em aumentar a carga aos poucos (progressão)",
+      "Descanse entre <strong>60 e 90 segundos</strong> entre as séries",
+      "Chegue na <strong>falha técnica</strong> na última série de cada exercício",
     ],
   },
   {
-    title: "Exercícios acessórios",
-    items: ["Fique entre <strong>8 e 15 repetições</strong>"],
-  },
-  {
-    title: "Finalizador de pegada (todo treino)",
+    title: "Progressão",
     items: [
-      "Farmer's Walk",
-      "Dead Hang",
-      "Hangs na toalha",
-      "Wrist Roller",
-      "Isso fortalece exatamente a pegada que costuma falhar no kimono",
+      "Aumente a carga quando completar <strong>todas as repetições</strong> de todas as séries",
     ],
   },
   {
-    title: "Filosofia do treino",
+    title: "Antes de treinar",
+    items: ["Aqueça de <strong>5 a 10 minutos</strong> antes de começar"],
+  },
+  {
+    title: "Recuperação",
     items: [
-      "Menos isoladores de bíceps/tríceps, mais <strong>barra fixa, remadas, farmer's walk, toalha e terra</strong>",
-      "Força nos movimentos básicos, costas e pegada muito fortes",
-      "Pernas fortes para explosão, base e raspagens",
+      "Durma de <strong>7 a 8 horas</strong> por noite",
+      "Coma proteína suficiente ao longo do dia",
+      "Descanso: <strong>quarta e domingo</strong>",
     ],
   },
 ];
@@ -503,13 +485,23 @@ function init() {
   if (todayWorkout) {
     selectTab(todayWorkout.id);
   } else {
-    // Weekend: show Monday with a rest banner on top
-    selectTab("monday");
+    // Rest day: show the next workout with a rest banner on top
+    const nextWorkout = findNextWorkout(weekday);
+    selectTab(nextWorkout.id);
     const banner = document.createElement("div");
     banner.className = "rest-banner";
-    banner.textContent = "🧘 Fim de semana — descanso ou treino livre. Segunda o plano recomeça!";
+    banner.textContent = `🧘 Hoje é descanso. Próximo treino: ${nextWorkout.name}.`;
     app.prepend(banner);
   }
+}
+
+function findNextWorkout(weekday) {
+  for (let offset = 1; offset <= 7; offset++) {
+    const day = (weekday + offset) % 7;
+    const workout = WORKOUT_DAYS.find((d) => d.weekday === day);
+    if (workout) return workout;
+  }
+  return WORKOUT_DAYS[0];
 }
 
 init();
