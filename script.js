@@ -9,8 +9,8 @@ const WORKOUT_DAYS = [
     focus: "Peito + Tríceps",
     exercises: [
       { id: "seg-supino-reto", videoKey: "bench-press", name: "Supino reto", scheme: "4×8–10" },
-      { id: "seg-supino-inclinado-halteres", videoKey: "db-incline-press", name: "Supino inclinado com halteres", scheme: "3×10" },
-      { id: "seg-crucifixo", videoKey: "chest-fly", name: "Crucifixo", scheme: "3×12" },
+      { id: "seg-supino-inclinado-halteres", videoKey: "db-incline-press", name: "Supino inclinado com halteres", scheme: "3×10", note: "Una os halteres no topo e aperte 1s" },
+      { id: "seg-peck-deck", videoKey: "pec-deck", name: "Peck deck (voador)", scheme: "3×12", note: "Segure 1–2s com os braços juntos" },
       { id: "seg-triceps-corda", videoKey: "triceps-rope", name: "Tríceps corda", scheme: "3×12" },
       { id: "seg-triceps-testa", videoKey: "skull-crusher", name: "Tríceps testa", scheme: "3×10" },
     ],
@@ -52,7 +52,7 @@ const WORKOUT_DAYS = [
     focus: "Peito + Costas",
     exercises: [
       { id: "sex-supino-inclinado", videoKey: "incline-bench", name: "Supino inclinado", scheme: "3×10" },
-      { id: "sex-crossover", videoKey: "cable-crossover", name: "Crossover", scheme: "3×12" },
+      { id: "sex-crossover", videoKey: "cable-crossover", name: "Crossover (mãos se cruzando)", scheme: "3×12–15", note: "Polia na altura do peito, cruze as mãos e aperte 1–2s" },
       { id: "sex-barra-fixa", videoKey: "pullup", name: "Barra fixa ou puxada", scheme: "3×8–10" },
       { id: "sex-remada-unilateral", videoKey: "one-arm-row", name: "Remada unilateral", scheme: "3×10" },
       { id: "sex-pullover", videoKey: "pullover", name: "Pullover", scheme: "3×12" },
